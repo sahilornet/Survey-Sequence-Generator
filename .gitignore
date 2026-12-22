@@ -1,0 +1,9 @@
+backend/.env
+frontend/.env
+backend/.venv/
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
